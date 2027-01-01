@@ -10,6 +10,7 @@ episodes.csv
 
 # Local calibration & discovered UI screenshots (recreated by `calibrate` / `train`)
 *.png
+!docs/gameplay.png
 discovered_screens/
 
 # Editor / OS clutter

@@ -4,6 +4,8 @@ A Rust tool that plays *Hill Climb Racing* on an **Android emulator** (or a phys
 
 It exists because the Windows desktop build of *Hill Climb Racing* is a Microsoft Store (UWP) package whose save is tied to your user account. Running against an isolated Android emulator keeps your Windows save completely untouched, needs no root, and does not require the emulator window to stay focused.
 
+![Trained CNN agent driving in Countryside](docs/demo.gif)
+
 ## What it actually does
 
 - Captures frames over `adb exec-out screencap` (raw uncompressed RGBA, falling back to PNG).
@@ -98,6 +100,8 @@ Press **`Ctrl + C`** to stop early. All completed episodes are already saved. Se
 ## Benchmarks (Hill Climber / Countryside, CPU-only CNN)
 
 Measured on BlueStacks 5 (`Rvc64`, Android 11 64-bit, `1600×900`, 2 CPU cores / 3 GB RAM / 30 FPS cap) with the 16,045-param CNN running at **`~231–350 ms/step`** (~3–4 Hz, 0% GPU):
+
+![Training progression chart](docs/learning_curve.svg)
 
 | Phase | Logged runs | Avg Reward | Avg Distance | Max Distance | Avg Coins | Mean Motion |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
