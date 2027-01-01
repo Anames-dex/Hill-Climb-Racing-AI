@@ -1,0 +1,393 @@
+{
+  "_comment": "Full Hill Climb Racing 1 (Android) progression table of allowed vehicles and stages (excludes the 9 ignored maps/events). Known coin costs are prefilled; null entries are learned automatically via OCR when the unlock modal is seen. Updated automatically when purchases are verified in-game.",
+  "vehicles": [
+    {
+      "name": "Hill Climber",
+      "cost": 0,
+      "unlocked": true,
+      "upgrades": {
+        "engine": 1,
+        "suspension": 3,
+        "tires": 2,
+        "special": 1
+      }
+    },
+    {
+      "name": "Motocross Bike",
+      "cost": 75000,
+      "unlocked": false
+    },
+    {
+      "name": "Monster Truck",
+      "cost": 100000,
+      "unlocked": false
+    },
+    {
+      "name": "Tractor",
+      "cost": 100000,
+      "unlocked": false
+    },
+    {
+      "name": "Carantula",
+      "cost": 100000,
+      "unlocked": false
+    },
+    {
+      "name": "Car Car",
+      "cost": null,
+      "unlocked": false
+    },
+    {
+      "name": "Hippie Van",
+      "cost": 120000,
+      "unlocked": false
+    },
+    {
+      "name": "Onewheeler",
+      "cost": 150000,
+      "unlocked": false
+    },
+    {
+      "name": "Quad Bike",
+      "cost": 175000,
+      "unlocked": false
+    },
+    {
+      "name": "Automobile",
+      "cost": 175000,
+      "unlocked": false
+    },
+    {
+      "name": "Trophy Truck",
+      "cost": 200000,
+      "unlocked": false
+    },
+    {
+      "name": "Tourist Bus",
+      "cost": 200000,
+      "unlocked": false
+    },
+    {
+      "name": "Race Car",
+      "cost": 250000,
+      "unlocked": false
+    },
+    {
+      "name": "Finger Screw",
+      "cost": 300000,
+      "unlocked": false
+    },
+    {
+      "name": "Police Car",
+      "cost": 350000,
+      "unlocked": false
+    },
+    {
+      "name": "Ambulance",
+      "cost": 400000,
+      "unlocked": false
+    },
+    {
+      "name": "Electric Car",
+      "cost": 450000,
+      "unlocked": false
+    },
+    {
+      "name": "Super Diesel 4x4",
+      "cost": 500000,
+      "unlocked": false
+    },
+    {
+      "name": "Rally Car",
+      "cost": 750000,
+      "unlocked": false
+    },
+    {
+      "name": "Dragster",
+      "cost": 800000,
+      "unlocked": false
+    },
+    {
+      "name": "Fire Truck",
+      "cost": 800000,
+      "unlocked": false
+    },
+    {
+      "name": "Dune Buggy",
+      "cost": 800000,
+      "unlocked": false
+    },
+    {
+      "name": "Chopper",
+      "cost": 1000000,
+      "unlocked": false
+    },
+    {
+      "name": "Lowrider",
+      "cost": 1000000,
+      "unlocked": false
+    },
+    {
+      "name": "Tank",
+      "cost": 1000000,
+      "unlocked": false
+    },
+    {
+      "name": "Snow Mobile",
+      "cost": 1000000,
+      "unlocked": false
+    },
+    {
+      "name": "Super Offroad",
+      "cost": 1000000,
+      "unlocked": false
+    },
+    {
+      "name": "Truck",
+      "cost": 1000000,
+      "unlocked": false
+    },
+    {
+      "name": "Hovercraft",
+      "cost": 1000000,
+      "unlocked": false
+    },
+    {
+      "name": "Minibike",
+      "cost": 1000000,
+      "unlocked": false
+    },
+    {
+      "name": "Sleigh",
+      "cost": 1000000,
+      "unlocked": false
+    },
+    {
+      "name": "Big Finger",
+      "cost": 1200000,
+      "unlocked": false
+    },
+    {
+      "name": "Kiddie Express",
+      "cost": 1500000,
+      "unlocked": false
+    },
+    {
+      "name": "Moonlander",
+      "cost": 1500000,
+      "unlocked": false
+    },
+    {
+      "name": "Hot Rod",
+      "cost": 1500000,
+      "unlocked": false
+    },
+    {
+      "name": "The Rocket",
+      "cost": 1500000,
+      "unlocked": false
+    },
+    {
+      "name": "Mutant",
+      "cost": 1500000,
+      "unlocked": false
+    },
+    {
+      "name": "Fast Car",
+      "cost": 1500000,
+      "unlocked": false
+    },
+    {
+      "name": "Luxury Car",
+      "cost": 2000000,
+      "unlocked": false
+    },
+    {
+      "name": "Fast Bike",
+      "cost": 3000000,
+      "unlocked": false
+    }
+  ],
+  "stages": [
+    {
+      "name": "Countryside",
+      "cost": 0,
+      "unlocked": true
+    },
+    {
+      "name": "Desert",
+      "cost": 35000,
+      "unlocked": false
+    },
+    {
+      "name": "Seasons",
+      "cost": 50000,
+      "unlocked": false
+    },
+    {
+      "name": "Arctic",
+      "cost": 75000,
+      "unlocked": false
+    },
+    {
+      "name": "Highway",
+      "cost": 135000,
+      "unlocked": false
+    },
+    {
+      "name": "Cave",
+      "cost": 150000,
+      "unlocked": false
+    },
+    {
+      "name": "Xmas",
+      "cost": 175000,
+      "unlocked": false
+    },
+    {
+      "name": "Moon",
+      "cost": 185000,
+      "unlocked": false
+    },
+    {
+      "name": "Boot Camp",
+      "cost": 210000,
+      "unlocked": false
+    },
+    {
+      "name": "Mars",
+      "cost": 250000,
+      "unlocked": false
+    },
+    {
+      "name": "Alien Planet",
+      "cost": 300000,
+      "unlocked": false
+    },
+    {
+      "name": "Arctic Cave",
+      "cost": 350000,
+      "unlocked": false
+    },
+    {
+      "name": "Forest",
+      "cost": 400000,
+      "unlocked": false
+    },
+    {
+      "name": "Mountain",
+      "cost": 450000,
+      "unlocked": false
+    },
+    {
+      "name": "Ragnarok",
+      "cost": 500000,
+      "unlocked": false
+    },
+    {
+      "name": "Mudpool",
+      "cost": 1000000,
+      "unlocked": false
+    },
+    {
+      "name": "Volcano",
+      "cost": 1000000,
+      "unlocked": false
+    },
+    {
+      "name": "Beach",
+      "cost": 1000000,
+      "unlocked": false
+    },
+    {
+      "name": "Factory",
+      "cost": 1000000,
+      "unlocked": false
+    },
+    {
+      "name": "Roller Coaster",
+      "cost": 1200000,
+      "unlocked": false
+    },
+    {
+      "name": "Night",
+      "cost": null,
+      "unlocked": false
+    },
+    {
+      "name": "Junkyard",
+      "cost": null,
+      "unlocked": false
+    },
+    {
+      "name": "Rainbow",
+      "cost": null,
+      "unlocked": false
+    },
+    {
+      "name": "Nuclear Plant",
+      "cost": 1500000,
+      "unlocked": false
+    },
+    {
+      "name": "Neon",
+      "cost": null,
+      "unlocked": false
+    },
+    {
+      "name": "Super Countryside",
+      "cost": null,
+      "unlocked": false
+    },
+    {
+      "name": "Rooftops",
+      "cost": null,
+      "unlocked": false
+    },
+    {
+      "name": "Construction",
+      "cost": null,
+      "unlocked": false
+    },
+    {
+      "name": "Haunted",
+      "cost": null,
+      "unlocked": false
+    },
+    {
+      "name": "Northpole",
+      "cost": null,
+      "unlocked": false
+    },
+    {
+      "name": "Arena",
+      "cost": null,
+      "unlocked": false
+    },
+    {
+      "name": "Jungle",
+      "cost": null,
+      "unlocked": false
+    },
+    {
+      "name": "Prognosis",
+      "cost": null,
+      "unlocked": false
+    },
+    {
+      "name": "Bogland",
+      "cost": null,
+      "unlocked": false
+    },
+    {
+      "name": "Suburbs",
+      "cost": null,
+      "unlocked": false
+    },
+    {
+      "name": "Action Hero",
+      "cost": null,
+      "unlocked": false
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "device_serial": "127.0.0.1:5555",
+  "width": 1600,
+  "height": 900,
+  "gas_pedal": {
+    "x": 0.885,
+    "y": 0.82
+  },
+  "brake_pedal": {
+    "x": 0.115,
+    "y": 0.82
+  },
+  "start_button": {
+    "x": 0.778,
+    "y": 0.678
+  },
+  "retry_button": {
+    "x": 0.5,
+    "y": 0.8
+  },
+  "fuel_bar_roi": {
+    "x": 0.064,
+    "y": 0.018,
+    "w": 0.146,
+    "h": 0.048
+  },
+  "game_over_roi": {
+    "x": 0.3,
+    "y": 0.2,
+    "w": 0.4,
+    "h": 0.18
+  },
+  "hold_ms": 320,
+  "package_name": "com.fingersoft.hillclimb",
+  "ignored_stages": [
+    "garage",
+    "more from us",
+    "daily challenge",
+    "country roads",
+    "daily event",
+    "fingersports",
+    "i wanna be your santa!",
+    "retro mission",
+    "space mission"
+  ]
+}

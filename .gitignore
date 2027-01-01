@@ -1,0 +1,18 @@
+# Rust build outputs
+target/
+
+# Local model weights & run logs (recreated automatically by `train`)
+dqn_weights.json
+cnn_weights.json
+*.replay.bin
+meta_state.json
+episodes.csv
+
+# Local calibration & discovered UI screenshots (recreated by `calibrate` / `train`)
+*.png
+discovered_screens/
+
+# Editor / OS clutter
+.vscode/
+.DS_Store
+Thumbs.db
